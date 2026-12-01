@@ -78,4 +78,4 @@ V2 — prueba con 17 obras (2022–2025).
 
 ---
 
-Eluart B. Barajas — eluart@gmail.com
+Eluart
