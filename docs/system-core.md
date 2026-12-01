@@ -169,3 +169,34 @@ pero no negar.
 Sistema estable.
 Comportamiento coherente.
 Listo para escalar.
+
+
+---
+
+# V2 — SÁCADAS (prueba, v2.html)
+
+Mismo sistema que V1. Se agrega una capa invisible.
+
+## Zonas
+Cada imagen tiene zonas que coinciden visualmente con zonas de otras imágenes.
+Se calculan solo con píxeles: forma (manchas completas), línea, color.
+No usan títulos, fechas ni carpetas.
+
+## Filtración
+Si el cursor se sostiene sobre una zona de la imagen dominante,
+la otra imagen empieza a filtrarse por esa zona.
+Si el cursor sale, la filtración se pierde (memoria con fuga).
+
+## Salto
+Si la intención se sostiene, la otra imagen emerge desde ese mismo punto,
+con su zona exactamente donde estaba la zona anterior,
+y hereda la dominancia.
+Su nueva casa en el campo es el lugar donde emergió.
+
+El campo se reorganiza con el recorrido.
+
+## Se mantiene
+- no click
+- no interfaz visible
+- el campo nunca desaparece
+- el sistema puede resistir, pero no negar
