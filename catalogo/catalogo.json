@@ -10,130 +10,481 @@
     "densidad": "0 vacío – 1 saturado"
   },
   "constelaciones": [
-    { "id": "telon", "nombre": "telón", "lectura": "Cortinas que no abren nada. La tela es a la vez el cuadro y lo que tapa el cuadro: el escenario sin función. Es donde más se nota tu otro oficio." },
-    { "id": "goteo", "nombre": "goteo", "lectura": "Agua doméstica que se escapa: canaletas, mangueras, cubetas, remolinos. Plomería convertida en paisaje; el sistema siempre gotea por algún lado." },
-    { "id": "pliegue", "nombre": "pliegue", "lectura": "Geometría que se dobla hasta volverse arquitectura o cara. Las pirámides aparecen en 2022 en pantalla y regresan en 2025 sobre tela: el mismo salto en dos soportes." },
-    { "id": "cita", "nombre": "cuerpo prestado", "lectura": "Cuerpos que vienen de otras imágenes: una escultura, una revista, una foto de prensa, un caballo de banco de imágenes. Nadie posó; todos fueron copiados." }
+    {
+      "id": "telon",
+      "nombre": "telón",
+      "lectura": "Cortinas que no abren nada. La tela es a la vez el cuadro y lo que tapa el cuadro: el escenario sin función. Es donde más se nota tu otro oficio."
+    },
+    {
+      "id": "goteo",
+      "nombre": "goteo",
+      "lectura": "Agua doméstica que se escapa: canaletas, mangueras, cubetas, remolinos. Plomería convertida en paisaje; el sistema siempre gotea por algún lado."
+    },
+    {
+      "id": "pliegue",
+      "nombre": "pliegue",
+      "lectura": "Geometría que se dobla hasta volverse arquitectura o cara. Las pirámides aparecen en 2022 en pantalla y regresan en 2025 sobre tela: el mismo salto en dos soportes."
+    },
+    {
+      "id": "cita",
+      "nombre": "cuerpo prestado",
+      "lectura": "Cuerpos que vienen de otras imágenes: una escultura, una revista, una foto de prensa, un caballo de banco de imágenes. Nadie posó; todos fueron copiados."
+    }
   ],
   "piezas": [
     {
-      "id": "220106a", "titulo": "Addicted to Theory", "anio": 2022, "archivo": "assets/obra/220106a_addicted-to-theory.gif",
+      "id": "220106a",
+      "titulo": "Addicted to Theory",
+      "anio": 2022,
+      "archivo": "assets/obra/220106a_addicted-to-theory.gif",
       "lectura": "Un carrusel-veleta gira sobre un estanque en remolino, con barras de color de fondo como señal de ajuste de TV. Una máquina que solo sirve para indicar hacia dónde sopla.",
-      "constelaciones": ["goteo"], "origen_forma": "sistema", "estado": 0, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.8,
-      "afinidades": [{ "id": "220129", "por": "agua azul contenida que se mueve en círculo" }, { "id": "220301", "por": "cono de color en el centro" }],
-      "lrt": { "notas": "En tezos: MINTED." }
+      "constelaciones": [
+        "goteo"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.8,
+      "afinidades": [
+        {
+          "id": "220129",
+          "por": "agua azul contenida que se mueve en círculo"
+        },
+        {
+          "id": "220301",
+          "por": "cono de color en el centro"
+        }
+      ],
+      "lrt": {
+        "notas": "En tezos: MINTED."
+      }
     },
     {
-      "id": "220124b", "titulo": "Mid Urban Haiku", "anio": 2022, "archivo": "assets/obra/220124b_mid-urban-haiku.jpg",
+      "id": "220124b",
+      "titulo": "Mid Urban Haiku",
+      "anio": 2022,
+      "archivo": "assets/obra/220124b_mid-urban-haiku.jpg",
       "lectura": "Una canaleta bajo un tejado deja caer un hilo de agua exacto dentro de una cubeta. Todo el cuadro existe para ese hilo.",
-      "constelaciones": ["goteo"], "origen_forma": "gravedad", "estado": -0.2, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.5,
-      "afinidades": [{ "id": "220129", "por": "plomería doméstica" }, { "id": "250121", "por": "lo que cae vertical" }],
-      "lrt": { "notas": "Antes: Rural Incognita. En tezos: MINTED." }
+      "constelaciones": [
+        "goteo"
+      ],
+      "origen_forma": "gravedad",
+      "estado": -0.2,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.5,
+      "afinidades": [
+        {
+          "id": "220129",
+          "por": "plomería doméstica"
+        },
+        {
+          "id": "250121",
+          "por": "lo que cae vertical"
+        }
+      ],
+      "lrt": {
+        "notas": "Antes: Rural Incognita. En tezos: MINTED."
+      }
     },
     {
-      "id": "220129", "titulo": "Cassandra Complex", "anio": 2022, "archivo": "assets/obra/220129_cassandra-complex.jpg",
+      "id": "220129",
+      "titulo": "Cassandra Complex",
+      "anio": 2022,
+      "archivo": "assets/obra/220129_cassandra-complex.jpg",
       "lectura": "Un patio inundado de azul plano, una pared de ladrillo, una manguera negra y una mancha-isla flotando arriba. La profecía es una fuga.",
-      "constelaciones": ["goteo"], "origen_forma": "gesto", "estado": -0.4, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.6,
-      "afinidades": [{ "id": "220124b", "por": "plomería doméstica" }, { "id": "220212", "por": "la misma forma de mancha-mapa" }],
-      "lrt": { "notas": "Antes: ground 0. En tezos: MINTED." }
+      "constelaciones": [
+        "goteo"
+      ],
+      "origen_forma": "gesto",
+      "estado": -0.4,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.6,
+      "afinidades": [
+        {
+          "id": "220124b",
+          "por": "plomería doméstica"
+        },
+        {
+          "id": "220212",
+          "por": "la misma forma de mancha-mapa"
+        }
+      ],
+      "lrt": {
+        "notas": "Antes: ground 0. En tezos: MINTED."
+      }
     },
     {
-      "id": "220212", "titulo": "Carbon Footprints Hut Hunt", "anio": 2022, "archivo": "assets/obra/220212_carbon-footprints-hut-hunt.gif",
+      "id": "220212",
+      "titulo": "Carbon Footprints Hut Hunt",
+      "anio": 2022,
+      "archivo": "assets/obra/220212_carbon-footprints-hut-hunt.gif",
       "lectura": "Dos manos sostienen un mapa del tesoro sobre un territorio rojo saturado: cabañas, fogatas, huellas. El juego de buscar como forma de dañar.",
-      "constelaciones": ["cita"], "origen_forma": "gesto", "estado": -0.3, "soporte": "pantalla", "cuerpo": "sí", "densidad": 0.95,
-      "afinidades": [{ "id": "220129", "por": "la misma mancha-mapa" }],
-      "lrt": { "notas": "En tezos: BURNED." }
+      "constelaciones": [
+        "cita"
+      ],
+      "origen_forma": "gesto",
+      "estado": -0.3,
+      "soporte": "pantalla",
+      "cuerpo": "sí",
+      "densidad": 0.95,
+      "afinidades": [
+        {
+          "id": "220129",
+          "por": "la misma mancha-mapa"
+        }
+      ],
+      "lrt": {
+        "notas": "En tezos: BURNED."
+      }
     },
     {
-      "id": "220218", "titulo": "horse in the city", "anio": 2022, "archivo": "assets/obra/220218_horse-in-the-city.jpg",
+      "id": "220218",
+      "titulo": "horse in the city",
+      "anio": 2022,
+      "archivo": "assets/obra/220218_horse-in-the-city.jpg",
       "lectura": "Un caballo blanco recortado, detenido entre líneas de construcción, perspectivas y un riel goteando rosa. El animal es lo único sólido en un plano a medio trazar.",
-      "constelaciones": ["cita"], "origen_forma": "cita", "estado": 0.3, "soporte": "pantalla", "cuerpo": "sí", "densidad": 0.4,
-      "afinidades": [{ "id": "2025-undavid", "por": "figura clásica copiada en blanco y gris" }],
-      "lrt": { "notas": "En tezos: MINTED." }
+      "constelaciones": [
+        "cita"
+      ],
+      "origen_forma": "cita",
+      "estado": 0.3,
+      "soporte": "pantalla",
+      "cuerpo": "sí",
+      "densidad": 0.4,
+      "afinidades": [
+        {
+          "id": "2025-undavid",
+          "por": "figura clásica copiada en blanco y gris"
+        }
+      ],
+      "lrt": {
+        "notas": "En tezos: MINTED."
+      }
     },
     {
-      "id": "220301", "titulo": "Malvinas", "anio": 2022, "archivo": "assets/obra/220301_malvinas.jpg",
+      "id": "220301",
+      "titulo": "Malvinas",
+      "anio": 2022,
+      "archivo": "assets/obra/220301_malvinas.jpg",
       "lectura": "Pirámides amarillas y pardas se cierran como una máscara o una cara-fortaleza. La geometría se vuelve rostro sin querer.",
-      "constelaciones": ["pliegue"], "origen_forma": "sistema", "estado": 0.5, "soporte": "pantalla", "cuerpo": "ambiguo", "densidad": 0.8,
-      "afinidades": [{ "id": "2025-nometoques", "por": "las mismas pirámides, tres años después, sobre tela" }, { "id": "220406-door", "por": "arquitectura que se cierra sobre sí" }],
-      "lrt": { "notas": "En tezos: MINTED." }
+      "constelaciones": [
+        "pliegue"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0.5,
+      "soporte": "pantalla",
+      "cuerpo": "ambiguo",
+      "densidad": 0.8,
+      "afinidades": [
+        {
+          "id": "2025-nometoques",
+          "por": "las mismas pirámides, tres años después, sobre tela"
+        },
+        {
+          "id": "220406-door",
+          "por": "arquitectura que se cierra sobre sí"
+        }
+      ],
+      "lrt": {
+        "notas": "En tezos: MINTED."
+      }
     },
     {
-      "id": "220406-fools", "titulo": "fools", "anio": 2022, "archivo": "assets/obra/220406_fools.jpg",
+      "id": "220406-fools",
+      "titulo": "fools",
+      "anio": 2022,
+      "archivo": "assets/obra/220406_fools.jpg",
       "lectura": "Arquitectura en blanco y negro hecha de planos, ruido y texturas de escáner. Un interior que no se puede habitar.",
-      "constelaciones": ["pliegue"], "origen_forma": "sistema", "estado": 0.2, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.85,
-      "afinidades": [{ "id": "220406-door", "por": "misma serie, mismo mes" }, { "id": "2025-chocamos", "por": "volúmenes grises" }],
-      "lrt": { "notas": "Serie abril 2022 BW Digital Paintings. En tezos: MINTED." }
+      "constelaciones": [
+        "pliegue"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0.2,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.85,
+      "afinidades": [
+        {
+          "id": "220406-door",
+          "por": "misma serie, mismo mes"
+        },
+        {
+          "id": "2025-chocamos",
+          "por": "volúmenes grises"
+        }
+      ],
+      "lrt": {
+        "notas": "Serie abril 2022 BW Digital Paintings. En tezos: MINTED."
+      }
     },
     {
-      "id": "220406-door", "titulo": "door in E minor", "anio": 2022, "archivo": "assets/obra/220406_door-in-e-minor.jpg",
+      "id": "220406-door",
+      "titulo": "door in E minor",
+      "anio": 2022,
+      "archivo": "assets/obra/220406_door-in-e-minor.jpg",
       "lectura": "Un cilindro de líneas verticales, como un escenario circular visto desde arriba. Las rayas ya son cortina antes de que existan las cortinas.",
-      "constelaciones": ["pliegue", "telon"], "origen_forma": "sistema", "estado": 0.4, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.75,
-      "afinidades": [{ "id": "250121", "por": "líneas verticales que caen como tela" }, { "id": "220406-fools", "por": "misma serie" }],
-      "lrt": { "notas": "Serie abril 2022 BW Digital Paintings. En tezos: MINTED." }
+      "constelaciones": [
+        "pliegue",
+        "telon"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0.4,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.75,
+      "afinidades": [
+        {
+          "id": "250121",
+          "por": "líneas verticales que caen como tela"
+        },
+        {
+          "id": "220406-fools",
+          "por": "misma serie"
+        }
+      ],
+      "lrt": {
+        "notas": "Serie abril 2022 BW Digital Paintings. En tezos: MINTED."
+      }
     },
     {
-      "id": "230608a", "titulo": "Body and Soul", "anio": 2023, "archivo": "assets/obra/230608a_body-and-soul.jpg",
+      "id": "230608a",
+      "titulo": "Body and Soul",
+      "anio": 2023,
+      "archivo": "assets/obra/230608a_body-and-soul.jpg",
       "lectura": "Óleo: un rostro en primer plano con pelo azul y, a su lado, una mujer de vestido rojo con bolso de marca. Dos imágenes de revista pegadas sin costura.",
-      "constelaciones": ["cita"], "origen_forma": "cita", "estado": 0, "soporte": "tela", "cuerpo": "sí", "densidad": 0.6,
-      "afinidades": [{ "id": "230608b", "por": "mismo día, misma manera de pintar fotos de prensa" }],
-      "lrt": { "notas": "Óleo sobre tela, 150 × 116 cm, 2023 (según la ficha de la imagen)." }
+      "constelaciones": [
+        "cita"
+      ],
+      "origen_forma": "cita",
+      "estado": 0,
+      "soporte": "tela",
+      "cuerpo": "sí",
+      "densidad": 0.6,
+      "afinidades": [
+        {
+          "id": "230608b",
+          "por": "mismo día, misma manera de pintar fotos de prensa"
+        }
+      ],
+      "lrt": {
+        "notas": "Óleo sobre tela, 150 × 116 cm, 2023 (según la ficha de la imagen)."
+      }
     },
     {
-      "id": "230608b", "titulo": "Cool Meditations", "anio": 2023, "archivo": "assets/obra/230608b_cool-meditations.jpg",
+      "id": "230608b",
+      "titulo": "Cool Meditations",
+      "anio": 2023,
+      "archivo": "assets/obra/230608b_cool-meditations.jpg",
       "lectura": "Óleo: un hombre que se tapa la cara, el Capitolio, un auto deportivo dorado y un globo. Poder y lujo pintados como postal.",
-      "constelaciones": ["cita"], "origen_forma": "cita", "estado": -0.2, "soporte": "tela", "cuerpo": "sí", "densidad": 0.75,
-      "afinidades": [{ "id": "230608a", "por": "mismo día" }],
-      "lrt": { "notas": "La imagen se parece a Biden Lambo (230002): ¿es la misma obra?" }
+      "constelaciones": [
+        "cita"
+      ],
+      "origen_forma": "cita",
+      "estado": -0.2,
+      "soporte": "tela",
+      "cuerpo": "sí",
+      "densidad": 0.75,
+      "afinidades": [
+        {
+          "id": "230608a",
+          "por": "mismo día"
+        }
+      ],
+      "lrt": {
+        "notas": "Antes: Biden Lambo (misma obra, nombre final Cool Meditations)."
+      }
     },
     {
-      "id": "2025-chocamos", "titulo": "Chocamos", "anio": 2025, "archivo": "assets/obra/2025_chocamos.jpg",
+      "id": "2025-chocamos",
+      "titulo": "Chocamos",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_chocamos.jpg",
       "lectura": "Veinte cuadros de un mismo bloque gris que cambia poco a poco: una animación vista como hoja de contactos.",
-      "constelaciones": ["pliegue"], "origen_forma": "sistema", "estado": 0, "soporte": "pantalla", "cuerpo": "no", "densidad": 0.5,
-      "afinidades": [{ "id": "220406-fools", "por": "volúmenes grises" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR)." }
+      "constelaciones": [
+        "pliegue"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0,
+      "soporte": "pantalla",
+      "cuerpo": "no",
+      "densidad": 0.5,
+      "afinidades": [
+        {
+          "id": "220406-fools",
+          "por": "volúmenes grises"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR)."
+      }
     },
     {
-      "id": "2025-entretenimiento", "titulo": "Entretenimiento", "anio": 2025, "archivo": "assets/obra/2025_entretenimiento.jpg",
+      "id": "2025-entretenimiento",
+      "titulo": "Entretenimiento",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_entretenimiento.jpg",
       "lectura": "Tela plisada colgada como telón, oscura, con verdes y rojos que suben como luz de escenario apagándose.",
-      "constelaciones": ["telon"], "origen_forma": "gravedad", "estado": -0.3, "soporte": "tela-objeto", "cuerpo": "no", "densidad": 0.6,
-      "afinidades": [{ "id": "2025-grb", "por": "misma familia de telones" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR)." }
+      "constelaciones": [
+        "telon"
+      ],
+      "origen_forma": "gravedad",
+      "estado": -0.3,
+      "soporte": "tela-objeto",
+      "cuerpo": "no",
+      "densidad": 0.6,
+      "afinidades": [
+        {
+          "id": "2025-grb",
+          "por": "misma familia de telones"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR)."
+      }
     },
     {
-      "id": "2025-grb", "titulo": "GRB", "anio": 2025, "archivo": "assets/obra/2025_grb.jpg",
+      "id": "2025-grb",
+      "titulo": "GRB",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_grb.jpg",
       "lectura": "Pliegues verticales que van de verde a rojo a azul: un degradado de luz de escenario atrapado en la tela.",
-      "constelaciones": ["telon"], "origen_forma": "gravedad", "estado": 0.2, "soporte": "tela-objeto", "cuerpo": "no", "densidad": 0.5,
-      "afinidades": [{ "id": "2025-letssee", "por": "misma familia" }, { "id": "220106a", "por": "barras de color" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR)." }
+      "constelaciones": [
+        "telon"
+      ],
+      "origen_forma": "gravedad",
+      "estado": 0.2,
+      "soporte": "tela-objeto",
+      "cuerpo": "no",
+      "densidad": 0.5,
+      "afinidades": [
+        {
+          "id": "2025-letssee",
+          "por": "misma familia"
+        },
+        {
+          "id": "220106a",
+          "por": "barras de color"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR)."
+      }
     },
     {
-      "id": "2025-letssee", "titulo": "Let's see", "anio": 2025, "archivo": "assets/obra/2025_lets-see.jpg",
+      "id": "2025-letssee",
+      "titulo": "Let's see",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_lets-see.jpg",
       "lectura": "Telón azul y morado, más ancho y caído. El título pide ver y la obra es justamente lo que no deja ver.",
-      "constelaciones": ["telon"], "origen_forma": "gravedad", "estado": -0.1, "soporte": "tela-objeto", "cuerpo": "no", "densidad": 0.55,
-      "afinidades": [{ "id": "2025-grb", "por": "misma familia" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR)." }
+      "constelaciones": [
+        "telon"
+      ],
+      "origen_forma": "gravedad",
+      "estado": -0.1,
+      "soporte": "tela-objeto",
+      "cuerpo": "no",
+      "densidad": 0.55,
+      "afinidades": [
+        {
+          "id": "2025-grb",
+          "por": "misma familia"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR)."
+      }
     },
     {
-      "id": "2025-nometoques", "titulo": "No me toques", "anio": 2025, "archivo": "assets/obra/2025_no-me-toques.jpg",
+      "id": "2025-nometoques",
+      "titulo": "No me toques",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_no-me-toques.jpg",
       "lectura": "Pirámides doradas y moradas que salen de una superficie gris como escamas o armadura. Defensa geométrica.",
-      "constelaciones": ["pliegue"], "origen_forma": "sistema", "estado": 0.5, "soporte": "tela", "cuerpo": "ambiguo", "densidad": 0.6,
-      "afinidades": [{ "id": "220301", "por": "las mismas pirámides en 2022" }, { "id": "250121", "por": "mismo degradado dorado-morado" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR)." }
+      "constelaciones": [
+        "pliegue"
+      ],
+      "origen_forma": "sistema",
+      "estado": 0.5,
+      "soporte": "tela",
+      "cuerpo": "ambiguo",
+      "densidad": 0.6,
+      "afinidades": [
+        {
+          "id": "220301",
+          "por": "las mismas pirámides en 2022"
+        },
+        {
+          "id": "250121",
+          "por": "mismo degradado dorado-morado"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR)."
+      }
     },
     {
-      "id": "250121", "titulo": "Todo sucede adentro", "anio": 2025, "archivo": "assets/obra/250121_todo-sucede-adentro.jpg",
+      "id": "250121",
+      "titulo": "Todo sucede adentro",
+      "anio": 2025,
+      "archivo": "assets/obra/250121_todo-sucede-adentro.jpg",
       "lectura": "La cortina se derrite hacia abajo en franjas de luz dorada y morada. Es el momento en que el telón deja de ser tela y se vuelve pintura.",
-      "constelaciones": ["telon", "goteo"], "origen_forma": "gravedad", "estado": -0.6, "soporte": "tela", "cuerpo": "no", "densidad": 0.6,
-      "afinidades": [{ "id": "2025-nometoques", "por": "mismo degradado" }, { "id": "220406-door", "por": "líneas verticales" }, { "id": "220124b", "por": "lo que cae" }],
-      "lrt": { "notas": "Colección TODO SUCEDE ADENTRO." }
+      "constelaciones": [
+        "telon",
+        "goteo"
+      ],
+      "origen_forma": "gravedad",
+      "estado": -0.6,
+      "soporte": "tela",
+      "cuerpo": "no",
+      "densidad": 0.6,
+      "afinidades": [
+        {
+          "id": "2025-nometoques",
+          "por": "mismo degradado"
+        },
+        {
+          "id": "220406-door",
+          "por": "líneas verticales"
+        },
+        {
+          "id": "220124b",
+          "por": "lo que cae"
+        }
+      ],
+      "lrt": {
+        "notas": "Colección TODO SUCEDE ADENTRO."
+      }
     },
     {
-      "id": "2025-undavid", "titulo": "Un David", "anio": 2025, "archivo": "assets/obra/2025_un-david.jpg",
+      "id": "2025-undavid",
+      "titulo": "Un David",
+      "anio": 2025,
+      "archivo": "assets/obra/2025_un-david.jpg",
       "lectura": "El busto del David pintado en grises, como un ejercicio de academia. El cuerpo más copiado de la historia, copiado otra vez.",
-      "constelaciones": ["cita"], "origen_forma": "cita", "estado": 0, "soporte": "tela", "cuerpo": "sí", "densidad": 0.4,
-      "afinidades": [{ "id": "220218", "por": "figura clásica en blanco" }, { "id": "230608a", "por": "rostro pintado de una imagen ajena" }],
-      "lrt": { "notas": "Sin número aún (está en la selección UAR, 2024-25)." }
+      "constelaciones": [
+        "cita"
+      ],
+      "origen_forma": "cita",
+      "estado": 0,
+      "soporte": "tela",
+      "cuerpo": "sí",
+      "densidad": 0.4,
+      "afinidades": [
+        {
+          "id": "220218",
+          "por": "figura clásica en blanco"
+        },
+        {
+          "id": "230608a",
+          "por": "rostro pintado de una imagen ajena"
+        }
+      ],
+      "lrt": {
+        "notas": "Sin número aún (está en la selección UAR, 2024-25)."
+      }
     }
   ]
 }
