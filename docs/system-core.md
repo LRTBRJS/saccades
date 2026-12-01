@@ -173,7 +173,7 @@ Listo para escalar.
 
 ---
 
-# V2 — SÁCADAS (prueba, v2.html)
+# V2 — SÁCADAS (index.html)
 
 Mismo sistema que V1. Se agrega una capa invisible.
 
